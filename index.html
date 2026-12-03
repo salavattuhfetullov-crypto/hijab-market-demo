@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>Хиджаб Маркет — хиджабы, абайи и готовые образы</title>
+  <meta name="description" content="Демонстрационная витрина «Хиджаб Маркет». Хиджабы, абайи, комплекты и аксессуары. Посмотрите образы и узнайте, как связаться с магазином.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Хиджаб Маркет — хиджабы, абайи и готовые образы">
+  <meta property="og:description" content="Демонстрационная витрина магазина с каталогом образов и контактами.">
+  <meta property="og:url" content="https://salavattuhfetullov-crypto.github.io/hijab-market-demo/">
+  <meta property="og:image" content="https://salavattuhfetullov-crypto.github.io/hijab-market-demo/assets/hero.webp">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">К каталогу</a>
+  <header class="top">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Хиджаб Маркет, к началу"><span class="monogram" aria-hidden="true">HM</span><span class="brand-type">ХИДЖАБ<br>МАРКЕТ</span></a>
+      <nav aria-label="Навигация по сайту"><a href="#catalog">Коллекция</a><a href="#lookbook">Образы</a><a href="#contact">Контакты</a></nav>
+      <a class="top-contact" href="tel:+79871814907"><span class="desktop-phone">+7 987 181-49-07</span><span class="mobile-phone">Позвонить</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-frame">
+        <img class="hero-photo" src="assets/hero.webp" width="1536" height="1024" alt="Два образа с хиджабами в шоколадной и песочной гамме" fetchpriority="high">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label"><span></span>Коллекция «Песок и олива»</p>
+          <h1 id="hero-title">Хиджабы и<br><em>готовые образы</em></h1>
+          <p class="hero-text">Платки, абайи и комплекты в оттенках, которые легко сочетать.</p>
+          <a class="button light" href="#catalog">Смотреть коллекцию <span aria-hidden="true">↘</span></a>
+        </div>
+        <a class="hero-link" href="#lookbook">Образы коллекции <span aria-hidden="true">↘</span></a>
+      </div>
+    </section>
+    <section class="section shell" id="catalog" aria-labelledby="catalog-title">
+      <div class="catalog-head">
+        <div><p class="eyebrow"><span></span>Витрина магазина</p><h2 id="catalog-title">Найдите свой образ</h2></div>
+        <p>Лёгкие платки, свободные силуэты и аксессуары. Выберите категорию, чтобы рассмотреть детали.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Категория коллекции" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Вся коллекция</button>
+        <button type="button" data-filter="hijab" aria-pressed="false">Хиджабы</button>
+        <button type="button" data-filter="clothes" aria-pressed="false">Абайи и комплекты</button>
+        <button type="button" data-filter="accessories" aria-pressed="false">Аксессуары</button>
+      </div>
+      <p class="sr-only" id="catalog-status" role="status"></p>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript><p class="catalog-note">В витрине представлены хиджабы, абайи, комплекты и аксессуары. Узнать подробности можно по телефону <a href="tel:+79871814907">+7 987 181-49-07</a>.</p></noscript>
+      <p class="catalog-note">Демонстрационные образы. Съёмка сгенерирована для макета. Наличие и цены уточняйте в магазине.</p>
+    </section>
+    <section class="shell lookbook" id="lookbook" aria-labelledby="lookbook-title">
+      <div class="look-photo"><img src="assets/atelier.webp" width="1536" height="1024" alt="Оливковый платок и сложенные ткани в тёплых нейтральных оттенках" loading="lazy"></div>
+      <div class="look-copy">
+        <p class="eyebrow"><span></span>Идея для образа</p>
+        <h2 id="lookbook-title">Песок.<br><em>Олива. Шоколад.</em></h2>
+        <p>Песочный комплект даёт спокойную основу. Оливковый платок добавляет глубины, а шоколадный подойдёт, если хочется более тёплого акцента.</p>
+        <a class="button outline" href="#catalog" data-select="hijab">Посмотреть платки <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="shell contact" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow"><span></span>Контакты магазина</p>
+      <h2 id="contact-title">Хотите подобрать образ?</h2>
+      <p>Позвоните, чтобы уточнить наличие, размеры и условия покупки.</p>
+      <a class="phone" href="tel:+79871814907">+7 987 181-49-07 <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#top"><span class="monogram" aria-hidden="true">HM</span><span class="brand-type">ХИДЖАБ<br>МАРКЕТ</span></a><small>Демонстрационная витрина</small><a class="to-top" href="#top">К началу ↑</a></footer>
+  <dialog id="product-dialog" aria-labelledby="detail-title">
+    <div class="dialog-layout">
+      <form method="dialog"><button class="close" aria-label="Закрыть карточку">×</button></form>
+      <div class="detail-image" role="img"></div>
+      <div class="detail-body"><p class="eyebrow detail-category"></p><h2 id="detail-title"></h2><p class="detail-description"></p><p class="detail-note">Демонстрационный образ. Наличие и цену уточняйте в магазине.</p><a class="button dark" href="tel:+79871814907">Позвонить в магазин <span aria-hidden="true">↗</span></a></div>
+    </div>
+  </dialog>
+</body>
+</html>
